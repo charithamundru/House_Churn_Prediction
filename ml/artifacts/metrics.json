@@ -1,0 +1,70 @@
+{
+  "model_name": "Deep Artificial Neural Network (ANN)",
+  "framework": "TensorFlow/Keras",
+  "r2_score": 0.9821307063102722,
+  "mae_inr": 537302.9375,
+  "mae_lakhs": 5.37,
+  "rmse_inr": 888212.5398979683,
+  "rmse_lakhs": 8.88,
+  "mse": 788921516032.0,
+  "mape": 4.059013724327087,
+  "train_samples": 5249,
+  "val_samples": 1126,
+  "test_samples": 1125,
+  "total_dataset_size": 7500,
+  "training_epochs": 67,
+  "training_duration_seconds": 20.0,
+  "unit_scale": 100000.0,
+  "feature_importance": {
+    "square_feet": 48.5,
+    "location": 33.7,
+    "distance_to_city": 6.0,
+    "furnishing_status": 3.4,
+    "property_age": 2.5,
+    "amenities_score": 2.2,
+    "facing": 0.9,
+    "bedrooms": 0.8,
+    "floor_level": 0.8,
+    "parking_spaces": 0.5,
+    "gated_community": 0.5,
+    "bathrooms": 0.2
+  },
+  "architecture_summary": [
+    {
+      "layer": "Input Layer",
+      "units": 32,
+      "activation": "None",
+      "params": 0
+    },
+    {
+      "layer": "Dense Layer 1",
+      "units": 128,
+      "activation": "ReLU + BatchNorm + Dropout(0.2)",
+      "params": 4224
+    },
+    {
+      "layer": "Dense Layer 2",
+      "units": 64,
+      "activation": "ReLU + BatchNorm + Dropout(0.15)",
+      "params": 8256
+    },
+    {
+      "layer": "Dense Layer 3",
+      "units": 32,
+      "activation": "ReLU",
+      "params": 2080
+    },
+    {
+      "layer": "Dense Layer 4",
+      "units": 16,
+      "activation": "ReLU",
+      "params": 528
+    },
+    {
+      "layer": "Output Layer",
+      "units": 1,
+      "activation": "Linear",
+      "params": 17
+    }
+  ]
+}

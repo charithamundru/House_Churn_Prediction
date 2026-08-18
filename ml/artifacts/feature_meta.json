@@ -1,0 +1,108 @@
+{
+  "numerical_features": [
+    "square_feet",
+    "bedrooms",
+    "bathrooms",
+    "property_age",
+    "distance_to_city",
+    "parking_spaces",
+    "floor_level",
+    "total_floors",
+    "amenities_score",
+    "gated_community"
+  ],
+  "categorical_features": {
+    "location": [
+      "Jubilee Hills",
+      "Banjara Hills",
+      "Hitec City",
+      "Gachibowli",
+      "Madhapur",
+      "Financial District",
+      "Kondapur",
+      "Tellapur",
+      "Manikonda",
+      "Kukatpally",
+      "Nallagandla",
+      "Miyapur",
+      "Begumpet",
+      "Uppal",
+      "Bachupally"
+    ],
+    "furnishing_status": [
+      "Unfurnished",
+      "Semi-Furnished",
+      "Fully Furnished"
+    ],
+    "facing": [
+      "East",
+      "North",
+      "West",
+      "South"
+    ]
+  },
+  "feature_columns": [
+    "square_feet",
+    "bedrooms",
+    "bathrooms",
+    "property_age",
+    "distance_to_city",
+    "parking_spaces",
+    "floor_level",
+    "total_floors",
+    "amenities_score",
+    "gated_community",
+    "location_Jubilee Hills",
+    "location_Banjara Hills",
+    "location_Hitec City",
+    "location_Gachibowli",
+    "location_Madhapur",
+    "location_Financial District",
+    "location_Kondapur",
+    "location_Tellapur",
+    "location_Manikonda",
+    "location_Kukatpally",
+    "location_Nallagandla",
+    "location_Miyapur",
+    "location_Begumpet",
+    "location_Uppal",
+    "location_Bachupally",
+    "furnishing_status_Unfurnished",
+    "furnishing_status_Semi-Furnished",
+    "furnishing_status_Fully Furnished",
+    "facing_East",
+    "facing_North",
+    "facing_West",
+    "facing_South"
+  ],
+  "num_features": 32,
+  "target": "price",
+  "locations": [
+    "Jubilee Hills",
+    "Banjara Hills",
+    "Hitec City",
+    "Gachibowli",
+    "Madhapur",
+    "Financial District",
+    "Kondapur",
+    "Tellapur",
+    "Manikonda",
+    "Kukatpally",
+    "Nallagandla",
+    "Miyapur",
+    "Begumpet",
+    "Uppal",
+    "Bachupally"
+  ],
+  "furnishings": [
+    "Unfurnished",
+    "Semi-Furnished",
+    "Fully Furnished"
+  ],
+  "facings": [
+    "East",
+    "North",
+    "West",
+    "South"
+  ]
+}
